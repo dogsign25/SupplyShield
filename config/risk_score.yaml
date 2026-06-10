@@ -1,0 +1,17 @@
+vulnerability:
+  CRITICAL: 30
+  HIGH: 20
+  MEDIUM: 10
+  LOW: 5
+secret:
+  CRITICAL: 40
+  HIGH: 25
+  MEDIUM: 10
+  LOW: 5
+docker:
+  CRITICAL: 20
+  HIGH: 15
+  MEDIUM: 10
+  LOW: 5
+no_lockfile: 10
+

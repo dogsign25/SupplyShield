@@ -1,0 +1,13 @@
+{
+  "name": "supplyshield-vulnerable-node-sample",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "lodash": "4.17.15",
+    "express": "4.17.1"
+  },
+  "devDependencies": {
+    "minimist": "^0.0.8"
+  }
+}
+
